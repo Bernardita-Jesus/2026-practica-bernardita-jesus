@@ -161,6 +161,34 @@ Organicé el cierre de la práctica, ordené el material del semestre y comencé
 
 Semanas: [15](../semana-15/README.md), [16](../semana-16/README.md), [17](../semana-17/README.md).
 
+## Proyectos del informe
+
+En el informe presento cuatro proyectos. Para cada uno describo el encargo, cómo lo desarrollé, los fundamentos de las decisiones de diseño, los resultados y su ficha.
+
+### Proyecto 1: Cajas y paneles Popusintes
+
+Fue mi proyecto principal y el más desafiante. Por encargo de [Aarón](https://github.com/montoyamoraga), a partir de su tesis Popusíntesis, diseñé las carcasas de los **Popusintes** en formato **Eurorack**, modeladas de forma **paramétrica en OpenSCAD** desde un mismo código común. Partí con el panel de Relo y fui iterando con impresión 3D en PLA, grabando la versión en cada pieza. Cambié el ancho de los paneles a **5 y 10 HP** y unifiqué las perillas. Llegué a la versión **0.0.9**, y los módulos **atenu** y **suma** quedaron listos, funcionando y a la venta.
+
+Semanas: [03](../semana-03/README.md), [05](../semana-05/README.md), [06](../semana-06/README.md), [18](../semana-18/README.md).
+
+### Proyecto 2: Bote v0.1
+
+El **bote** es una caja Eurorack imprimible en 3D que reúne varios módulos. El encargo fue corregir sus dimensiones, su altura y sus perforaciones, e incorporar la fuente **chufe** y el bus **chufebu**. Pasé por cinco revisiones, de **rev-a** a **rev-e**, desde 48 HP y 90 mm de profundidad útil hasta 40 HP y 60 mm. Rediseñé la perforación del bus de poder como un **trapecio** para imprimirla sin soportes. Fabricamos los botes finales en PLA para la tesis y ya se vendió una unidad.
+
+Semanas: [17](../semana-17/README.md), [18](../semana-18/README.md), [19](../semana-19/README.md).
+
+### Proyecto 3: Carcasa Tacto 48
+
+Diseñé la caja de **Tacto 48**, un amplificador para micrófono piezoeléctrico de [Mati](https://github.com/misaaaaaa), con un conector XLR y un jack TS de 1/8". Partí con una caja impresa en 3D (**v0.0.1**) para probar los conectores y luego pasé a la **caja de aluminio Hammond 1590A**. Como el corte láser no corta aluminio, diseñé **guías impresas en 3D** para marcar y perforar la caja con taladro, hasta la versión **v0.0.4**. Aprendí que la perforación del XLR debería hacerse con una **broca corona**.
+
+Semanas: [10](../semana-10/README.md), [11](../semana-11/README.md), [12](../semana-12/README.md), [13](../semana-13/README.md).
+
+### Proyecto 4: Portafolio web
+
+Por encargo de [Aarón](https://github.com/montoyamoraga), armé mi **portafolio web** desde cero con **HTML** y **CSS**, y lo publiqué con **GitHub Pages**. Tomé como referente la web de lav.io por su simpleza, y lo organicé en tres secciones: Proyectos, Docencia y Sobre mí. Más adelante le agregué renders 3D de los paneles, del bote y de Tacto 48.
+
+Semanas: [08](../semana-08/README.md), [19](../semana-19/README.md).
+
 ## Informe en LaTeX
 
 El informe lo escribo directamente en LaTeX en la carpeta [informe-practica/latex](../informe-practica/latex/), en los archivos **portada.tex** y **cuerpo.tex**. El script **reducir-imagenes.sh** hace copias livianas de las fotos para que el PDF no supere los 24 MB que pide la pauta, y **Tectonic** lo compila.

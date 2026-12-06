@@ -66,3 +66,15 @@ Links de brocas corona:
 En la siguiente captura se puede ver la **distribución final** de las perforaciones en la caja de aluminio, en la versión **v0.0.4**: el XLR en uno de los extremos, con sus dos tornillos M3 en diagonal; el jack en la parte de abajo; y las dos perforaciones de los tornillos de la PCB.
 
 ![captura](./imagenes/captura-23.png)
+
+### Renders de Tacto 48
+
+Hice dos **renders** de la caja de **Tacto 48** a partir del modelo 3D de mi **[portafolio](https://github.com/Bernardita-Jesus/portafolio)**, con la misma luz y el mismo fondo que tiene en la web.
+
+En la siguiente captura se puede ver la caja de aluminio **Hammond 1590A** cerrada, con el conector **XLR** montado y sus tornillos.
+
+![captura](./imagenes/captura-42.png)
+
+En la siguiente captura se pueden ver las **piezas separadas**: la caja, el conector **XLR** con sus tornillos, el **jack** con su tuerca, la placa **tacto48 rev-c**, la tapa y los tornillos de la tapa.
+
+![captura](./imagenes/captura-43.png)
